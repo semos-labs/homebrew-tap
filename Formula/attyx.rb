@@ -1,7 +1,7 @@
 class Attyx < Formula
   desc "GPU-accelerated terminal emulator"
   homepage "https://github.com/semos-labs/attyx"
-  version "0.4.15"
+  version "0.4.17"
   license "MIT"
 
   depends_on :linux
@@ -9,11 +9,11 @@ class Attyx < Formula
   on_linux do
     on_intel do
       url "https://github.com/semos-labs/attyx/releases/download/v#{version}/attyx-linux-x64.tar.zst"
-      sha256 "51bf261d2ffa072c82d988651a6553fb034a8105938af7cd1861cf3f2c2b2549"
+      sha256 "ac288d4ce171023fdf0e34301b1ee709c80f42a641ee71b82b04437570b9eeb2"
     end
     on_arm do
       url "https://github.com/semos-labs/attyx/releases/download/v#{version}/attyx-linux-arm64.tar.zst"
-      sha256 "63ab66340d8f426fd0d6b48eb4aa38565f653dde54964c225492b3c8c103c36f"
+      sha256 "cf036cba9a99bb5ad7fa3cfa819cae4c78268f40c692b33c72ff5413c212c3f3"
     end
   end
 
